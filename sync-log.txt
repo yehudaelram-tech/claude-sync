@@ -15746,3 +15746,15 @@
 2026-12-10 17:48:25  Changes detected - syncing...
 2026-12-10 17:48:25  error: cannot pull with rebase: You have unstaged changes.
 2026-12-10 17:48:25  error: Please commit or stash them.
+2026-12-10 17:48:25  [main 2b240a7] Auto-sync 2026-12-10 17:48
+2026-12-10 17:48:25   1 file changed, 8 insertions(+)
+2026-12-10 17:48:28  remote: Internal Server Error        
+2026-12-10 17:48:28  remote: Request ID 4714:15B94B:1907FC:2724EA:6B1AC9CB        
+2026-12-10 17:48:28  remote: Time 2026-12-10T15:48:28Z
+2026-12-10 17:48:28  To https://github.com/yehudaelram-tech/claude-sync.git
+2026-12-10 17:48:28   ! [remote rejected] main -> main (Internal Server Error)
+2026-12-10 17:48:28  error: failed to push some refs to 'https://github.com/yehudaelram-tech/claude-sync.git'
+2026-12-10 17:48:28  Sync complete.
+2026-12-10 17:58:53  Changes detected - syncing...
+2026-12-10 17:58:53  error: cannot pull with rebase: You have unstaged changes.
+2026-12-10 17:58:53  error: Please commit or stash them.
