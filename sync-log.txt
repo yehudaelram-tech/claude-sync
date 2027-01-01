@@ -17109,3 +17109,11 @@
 2027-01-01 18:58:54  Changes detected - syncing...
 2027-01-01 18:58:54  error: cannot pull with rebase: You have unstaged changes.
 2027-01-01 18:58:54  error: Please commit or stash them.
+2027-01-01 18:58:54  [main ce51c5d] Auto-sync 2027-01-01 18:58
+2027-01-01 18:58:54   1 file changed, 8 insertions(+)
+2027-01-01 18:58:57  To https://github.com/yehudaelram-tech/claude-sync.git
+2027-01-01 18:58:57     6c3357f..ce51c5d  main -> main
+2027-01-01 18:58:57  Sync complete.
+2027-01-01 19:28:53  Changes detected - syncing...
+2027-01-01 19:28:53  error: cannot pull with rebase: You have unstaged changes.
+2027-01-01 19:28:53  error: Please commit or stash them.
